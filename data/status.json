@@ -1,44 +1,44 @@
 {
-	"checked": "2026-12-17",
+	"checked": "2026-12-24",
 	"series": {
 		"cpi_quarterly": {
 			"last_success": "2026-12-17",
 			"latest": "2026-Q3",
-			"error": null,
-			"failing_since": null,
+			"error": "HTTP Error 503: Service Temporarily Unavailable",
+			"failing_since": "2026-12-24",
 			"note": null,
-			"outcome": "unchanged"
+			"outcome": "failed"
 		},
 		"wpi_quarterly": {
 			"last_success": "2026-12-17",
 			"latest": "2026-Q3",
-			"error": null,
-			"failing_since": null,
+			"error": "HTTP Error 503: Service Temporarily Unavailable",
+			"failing_since": "2026-12-24",
 			"note": null,
-			"outcome": "unchanged"
+			"outcome": "failed"
 		},
 		"cpi_monthly": {
 			"last_success": "2026-12-17",
 			"latest": "2026-10",
-			"error": null,
-			"failing_since": null,
+			"error": "HTTP Error 503: Service Temporarily Unavailable",
+			"failing_since": "2026-12-24",
 			"note": null,
-			"outcome": "unchanged"
+			"outcome": "failed"
 		},
 		"unemployment_rate": {
-			"outcome": "updated",
+			"outcome": "failed",
 			"last_success": "2026-12-17",
 			"latest": "2026-11",
-			"error": null,
-			"failing_since": null,
+			"error": "HTTP Error 503: Service Temporarily Unavailable",
+			"failing_since": "2026-12-24",
 			"note": null
 		},
 		"underutilisation_rate": {
-			"outcome": "updated",
+			"outcome": "failed",
 			"last_success": "2026-12-17",
 			"latest": "2026-11",
-			"error": null,
-			"failing_since": null,
+			"error": "HTTP Error 503: Service Temporarily Unavailable",
+			"failing_since": "2026-12-24",
 			"note": null
 		}
 	}
